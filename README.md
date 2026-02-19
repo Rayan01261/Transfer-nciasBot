@@ -40,3 +40,7 @@ controlado via Telegram. Desenvolvido para uso interno dos funcionários do TJSE
 
 Este projeto funciona exclusivamente na rede interna do TJSE 
 e é destinado ao uso pelos seus funcionários.
+
+Usuário e senha usados foram omitidos do codigo fonte.
+
+Usuário precisa fazer o login no GRPWEB antes de usar o Bot.
